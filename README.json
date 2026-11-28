@@ -97,7 +97,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22254,
+                "stars": 22252,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -346,7 +346,7 @@
                 "open_issues": 36,
                 "owner": "microsoft",
                 "repo": "i-Code",
-                "stars": 1696,
+                "stars": 1695,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:01.755Z"
@@ -367,7 +367,7 @@
                 "open_issues": 30,
                 "owner": "luogen1996",
                 "repo": "LaVIN",
-                "stars": 524,
+                "stars": 523,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:01.755Z"
@@ -825,7 +825,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:41:17.777Z",
+    "last_updated": "2026-11-28T22:12:58.525Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Survey on multimodal learning research.",
