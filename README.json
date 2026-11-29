@@ -683,7 +683,7 @@
                 "open_issues": 64,
                 "owner": "orpatashnik",
                 "repo": "StyleCLIP",
-                "stars": 4116,
+                "stars": 4117,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:01.755Z"
@@ -825,7 +825,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:12:58.525Z",
+    "last_updated": "2026-11-29T22:14:41.545Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Survey on multimodal learning research.",
