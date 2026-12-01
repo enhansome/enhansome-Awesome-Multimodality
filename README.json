@@ -97,7 +97,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22252,
+                "stars": 22251,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -139,7 +139,7 @@
                 "open_issues": 135,
                 "owner": "salesforce",
                 "repo": "BLIP",
-                "stars": 5699,
+                "stars": 5698,
                 "topics": [
                   "image-captioning",
                   "image-text-retrieval",
@@ -168,7 +168,7 @@
                 "open_issues": 42,
                 "owner": "alibaba",
                 "repo": "AliceMind",
-                "stars": 2037,
+                "stars": 2036,
                 "topics": [
                   "bert",
                   "deep-learning",
@@ -304,7 +304,7 @@
                 "open_issues": 101,
                 "owner": "X-PLUG",
                 "repo": "mPLUG-Owl",
-                "stars": 2538,
+                "stars": 2537,
                 "topics": [
                   "alpaca",
                   "chatbot",
@@ -662,7 +662,7 @@
                 "open_issues": 16,
                 "owner": "microsoft",
                 "repo": "NUWA",
-                "stars": 2790,
+                "stars": 2789,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:01.755Z"
@@ -825,7 +825,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T22:14:41.545Z",
+    "last_updated": "2026-12-01T06:02:01.771Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Survey on multimodal learning research.",
