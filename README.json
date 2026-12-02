@@ -97,7 +97,7 @@
                 "open_issues": 691,
                 "owner": "microsoft",
                 "repo": "unilm",
-                "stars": 22251,
+                "stars": 22254,
                 "topics": [
                   "beit",
                   "beit-3",
@@ -194,7 +194,7 @@
                 "open_issues": 17,
                 "owner": "zengyan-97",
                 "repo": "X-VLM",
-                "stars": 520,
+                "stars": 521,
                 "topics": [
                   "multimodality",
                   "vision-and-language",
@@ -346,7 +346,7 @@
                 "open_issues": 36,
                 "owner": "microsoft",
                 "repo": "i-Code",
-                "stars": 1695,
+                "stars": 1696,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:01.755Z"
@@ -458,7 +458,7 @@
                 "open_issues": 6,
                 "owner": "EPFL-VILAB",
                 "repo": "MultiMAE",
-                "stars": 641,
+                "stars": 642,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:05:01.755Z"
@@ -825,7 +825,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T06:02:01.771Z",
+    "last_updated": "2026-12-02T13:13:59.697Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Survey on multimodal learning research.",
